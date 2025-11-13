@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@theme {
+  --font-primary: "Poppins", sans-serif;
+  --font-secondary: "Manrope", sans-serif;
+  --color-primary: #1C1E53;
+  --color-paragraph: #282938;
+}
+body{
+    @apply font-primary text-base text-paragraph leading-7
+}
+.container{
+    @apply max-w-[1340px] px-7.5 mx-auto
+}
+.main-menu ul li a{
+    @apply text-[#BBBBCB] font-medium leading-7 hover:text-white transition-all duration-300
+}
